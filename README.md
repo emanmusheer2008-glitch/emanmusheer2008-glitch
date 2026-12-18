@@ -49,12 +49,13 @@ A machine-learning decision-support system that analyses hydraulic time-series d
 
 | Competition | Role and work |
 |---|---|
-| **NASA International Space Apps Challenge 2026** | **Team Lead, OrbitFlame AI.** Challenge: *Flame in Freefall*: AI-powered exploration and visualisation of microgravity combustion research. |
+| **NASA International Space Apps Challenge 2026** | **Participant, OrbitFlame AI team (project not submitted).** Challenge: *Flame in Freefall*, AI-powered exploration and visualisation of microgravity combustion research. Research and system design: [orbitflame-ai](https://github.com/emanmusheer2008-glitch/orbitflame-ai). |
 | **TrafficFlowBench 2026, IEEE Big Data Cup** | Built a multi-task traffic-data pipeline (state reconstruction, queue forecasting, origin–destination / path-flow estimation); verified public leaderboard score **0.47045**. |
 
 ## Selected Credentials
 
 - **Microsoft Applied Skills:** Develop a Generative AI Chat App Using the Microsoft Foundry SDK
+- **[NASA Open Science 101](https://www.credly.com/badges/fabcc1f3-e204-4be1-95b5-da42477bc921):** NASA Open Science (Nov 2026)
 - **OpenAI Academy:** Design and Build Agentic Systems
 - **One Million AI Prompters:** Dubai Centre for AI / Dubai Future Foundation
 
