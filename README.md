@@ -4,6 +4,8 @@
 
 I build end-to-end AI and data systems for real-world problems, from collecting and validating data to evaluating models, deploying APIs and documenting the results honestly. My interests are multilingual AI, grounded generation, smart infrastructure and responsible machine learning.
 
+**[Portfolio](https://emanmusheer2008-glitch.github.io/portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/eman-musheer/)**
+
 ---
 
 ## Featured Projects
@@ -20,7 +22,7 @@ A deployed Arabic–English AI system that retrieves verified public-service evi
 - Held-out evaluation: Top-1 76.7% · Top-3 86.7% · MRR 0.829 · 93.0% confident-answer precision · **174 tests**
 - FastAPI production backend on a lightweight runtime (~0.3 GB RAM, no PyTorch)
 
-**[Live Web App](https://dalil-ai-production-tqj1.bolt.host/#/)** · **[Live API](https://emanmusheer2008.pythonanywhere.com)** · **[API Docs](https://emanmusheer2008.pythonanywhere.com/docs)** · **[Repository](https://github.com/emanmusheer2008-glitch/dalil-ai)**
+**[Live Web App](https://emanmusheer2008-glitch.github.io/dalil-ai/)** · **[Live API](https://emanmusheer2008.pythonanywhere.com)** · **[API Docs](https://emanmusheer2008.pythonanywhere.com/docs)** · **[Repository](https://github.com/emanmusheer2008-glitch/dalil-ai)**
 
 ---
 
@@ -35,7 +37,7 @@ A machine-learning decision-support system that analyses hydraulic time-series d
 - Risk alerts, alert explanations, sensor inspection guidance, CSV/XLSX analysis and exports
 - FastAPI inference API and interactive web and Streamlit interfaces · **95 tests**
 
-**[Live Web App](https://waterguard-ai-produc-qien.bolt.host)** · **[Live API Docs](https://waterguard-ai-saudi-production.up.railway.app/docs)** · **[Repository](https://github.com/emanmusheer2008-glitch/waterguard-ai-saudi)**
+**[Live Web App](https://emanmusheer2008-glitch.github.io/waterguard-ai-saudi/)** · **[Live API Docs](https://waterguard-ai-saudi-production.up.railway.app/docs)** · **[Repository](https://github.com/emanmusheer2008-glitch/waterguard-ai-saudi)**
 
 ---
 
@@ -77,6 +79,7 @@ Arabic NLP · AI Engineering · Data Science · Grounded & Responsible AI · Sma
 
 - **Email:** [eman.musheer2008@gmail.com](mailto:eman.musheer2008@gmail.com)
 - **LinkedIn:** [linkedin.com/in/eman-musheer](https://www.linkedin.com/in/eman-musheer)
+- **Portfolio:** [emanmusheer2008-glitch.github.io/portfolio](https://emanmusheer2008-glitch.github.io/portfolio/)
 
 ---
 
